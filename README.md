@@ -4,6 +4,8 @@
 
 Optimiza la planificación de turnos y el control de asistencia. Diseñado para ofrecer paneles diferenciados entre **Líderes** (gestión estratégica) y **Trabajadores** (operación diaria).
 
+> **Proyecto de aprendizaje (2026).** Lo desarrollé para practicar una aplicación web completa con roles, API REST, base de datos relacional y despliegue con Docker.
+
 ---
 
 ## 🚀 Tecnologías Principales
@@ -91,3 +93,17 @@ docker compose up --build
 | **Horas** | `/api/hora` | Registros de jornada. |
 | **Turnos** | `/api/planificacion`| Calendario maestro. |
 
+---
+
+## 🎓 Qué aprendí
+
+* Diseñar una API REST en capas (rutas, controladores y servicios con SQL).
+* Controlar el acceso por roles tanto en el backend como en el frontend (middleware de Next.js).
+* Modelar turnos, asistencia y solicitudes en PostgreSQL, con migraciones y triggers.
+* Levantar todo el entorno (frontend, API, base de datos y pgAdmin) con Docker Compose.
+
+---
+
+## Desarrollo asistido por IA
+
+Este proyecto lo desarrollé apoyándome en asistentes de IA como herramienta para avanzar más rápido en la programación. Yo definí el alcance, la arquitectura y las reglas del proyecto, y revisé, probé y ajusté cada resultado antes de integrarlo. La IA aceleró la escritura de código; las decisiones de diseño y la validación fueron mías.
